@@ -1,0 +1,5 @@
+[
+  {"id": 1, "sample_name": "SiC-6인치", "customer": "삼성전자", "quantity": 200, "status": "RESERVED"},
+  {"id": 2, "sample_name": "실리콘 웨이퍼-8인치", "customer": "SK하이닉스", "quantity": 150, "status": "CONFIRMED"},
+  {"id": 3, "sample_name": "산화막 웨이퍼-SiO2", "customer": "LG이노텍", "quantity": 300, "status": "PRODUCING"}
+]
